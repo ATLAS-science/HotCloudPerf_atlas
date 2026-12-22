@@ -1,0 +1,21 @@
+# Settings of the HotCloudPerf atlas. Read by tools/build_atlas.py.
+id: hotcloudperf
+short: "HotCloudPerf"
+name: "Workshop on Hot Topics in Cloud Computing Performance"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/HotCloudPerf_atlas
+site: https://zebozebo702.github.io/HotCloudPerf_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at the Workshop on Hot Topics in Cloud Computing Performance (HotCloudPerf):
+  a workshop on how fast, how steady and how costly computing in the cloud is. It meets every year with the performance engineering conference ICPE; only in 2019 it met with ICAC and SASO in Umeå.
+  It has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp and from the publishers' records.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks and sessions of 2018 and 2019, the session chairs of 2020-2023, and the names behind the panel of 2023.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

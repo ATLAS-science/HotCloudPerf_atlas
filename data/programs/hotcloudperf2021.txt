@@ -1,0 +1,14 @@
+# HotCloudPerf 2021 (4th HotCloudPerf), held with ICPE 2021
+# source: https://sites.google.com/view/hotcloudperf2021/home; the ACM record (DOI 10.1145/3447545) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@keynote Container Orchestration in Geo-Distributed Fog Computing Platforms | Guillaume Pierre {Guillaume Pierre Dblpgdxggej}
+@keynote AWS Lambda's Performance Journey | Marc Brooker
+@session Applications and Machine Learning | 
+An Empirical Evaluation of the Performance of Video Conferencing Systems | Richard Bieringa; Abijith Radhakrishnan; Tavneet Singh; Sophie Vos; Jesse Donkervliet; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Performance and Cost Comparison of Cloud Services for Deep Learning Workload | Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Mayank Mishra {Mayank Mishra Dblpcaxcidj}; Surya Palepu {Surya Palepu Dblpcjaxdjie}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+Distributed Double Machine Learning with a Serverless Architecture | Malte S. Kurz
+GradeML: Towards Holistic Performance Analysis for Machine Learning Workflows | Tim Hegeman; Matthijs Jansen {Matthijs Jansen Dblpcidxbeij}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Animesh Trivedi {Animesh Trivedi Dblpigxbbaea}
+@session Performance in the Cloud | 
+Towards Independent Run-Time Cloud Monitoring | Luuk Klaver; Thijs van der Knaap; Johan van der Geest; Edwin Harmsma; Bram van der Waaij; Paolo Pileggi
+10 Years Later: Cloud Computing is Closing the Performance Gap | Giulia Guidi {Giulia Guidi Dblpbidxiedj}; Marquita Ellis {Marquita Ellis Dblpcaexffhg}; Aydin Buluç {Aydin Buluç Dblpiaxbffc}; Katherine Yelick {Katherine Yelick Dblpyxkayelick}; David Culler {David Culler Dblpcxdavideculler}
+Cloud Performance Variability Prediction | Yuxuan Zhao; Dmitry Duplyakin {Dmitry Duplyakin Dblpbfbxffba}; Robert Ricci {Robert Ricci Dblpdhxcich}; Alexandru Uta {Alexandru Uta Dblpbfexefbj}

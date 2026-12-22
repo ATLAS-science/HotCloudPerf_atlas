@@ -1,0 +1,17 @@
+# HotCloudPerf 2025 (8th HotCloudPerf), held with ICPE 2025
+# source: https://hotcloudperf.spec.org/2025; the ACM record (DOI 10.1145/3680256) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session AI Performance | Klervie Toczé {Klervie Toczé Dblpbiaxidhd}
+@keynote The Cloud AI Imperative: Performance, Regulation, and Intelligent Automation | Padma Apparao {Padma Apparao Dblpbjxdaib}
+@session Resource Management and Performance Evaluation | Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}
+Investigating Performance Overhead of Distributed Tracing in Microservices and Serverless Systems | Anders Nõu; Sacheendra Talluri {Sacheendra Talluri Dblpcbaxdebh}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Daniele Bonetta {Daniele Bonetta Dblpfbxigig}
+IrisBench: An Open-Source Benchmark Suite for Video Processing Systems in Cloud | Zhiqi Li; Ruiqi Yu; Jianshu Liu
+Introducing Resource Awareness Levels in Edge Computing Resource Management | Klervie Toczé {Klervie Toczé Dblpbiaxidhd}
+GenAI for bottleneck Detection in Cloud Architecture | Sharod Roy Choudhury; Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Chetan Phalak {Chetan Phalak Dblpbgaxdhih}; Manju Ramesh {Manju Ramesh Dblpcicxibjb}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+@session Memory and Service Performance | Cristina L. Abad {Cristina L. Abad Dblpiixcic}
+Remote Memory Prefetching: Is Coarse-grained Fine? | James McMahon; Vinita Pawar; Ryan Stutsman {Ryan Stutsman Dblpacxbgfa}
+ObjecTier: Non-Invasively Boosting Memory Tiering Performance | Vinita Pawar; Ankit Bhardwaj; Ryan Stutsman {Ryan Stutsman Dblpacxbgfa}
+FAILS: A Framework for Automated Collection and Analysis of LLM Service Incidents | Sándor Battaglini-Fischer; Nishanthi Srinivasan; Bálint László Szarvas; Xiaoyu Chu; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@session Applications and Performance Modeling | Klervie Toczé {Klervie Toczé Dblpbiaxidhd}
+Microservice Applications and Their Workloads on GitHub | Yannik Lubas; Martin Straesser; Ivo Rohwer; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}; André Bauer {André Bauer Dblpbhxdbhi}
+@panel Performance Modeling for the Computing Continuum | Klervie Toczé {Klervie Toczé Dblpbiaxidhd} [moderator]; Padma Apparao {Padma Apparao Dblpbjxdaib}; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Matthijs Jansen {Matthijs Jansen Dblpcidxbeij}; Jose Castillo Lema

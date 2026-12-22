@@ -1,0 +1,20 @@
+# HotCloudPerf 2024 (7th HotCloudPerf), held with ICPE 2024
+# source: https://hotcloudperf.spec.org/2024; the ACM record (DOI 10.1145/3629527) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Performance, Scaling and Energy Efficiency | Dragi Kimovski
+@keynote Upscaling Messaging and Stateful Computation | Josef Spillner
+FootPrinter: Quantifying Data Center Carbon Footprint | Dante Niewenhuis; Sacheendra Talluri {Sacheendra Talluri Dblpcbaxdebh}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Tiziano De Matteis {Tiziano De Matteis Dblpbeexedfe}
+@invited Into the Fire: Delving into Kubernetes Performance and Scale with Kube-burner | Sai Sindhur Malleni; Raul Sevilla Canavate; Vishnu Challa
+@session Serverless, Multi-Cloud and Computing Continuum | Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}
+@keynote Engineering Serverless Application Life-cycles in Federated Serverless Infrastructures | Sashko Ristov {Sashko Ristov Dblpafxbbcgi}
+Towards Geo-Distributed Training of ML Models in a Multi-Cloud Environment | Chetan Phalak {Chetan Phalak Dblpbgaxdhih}; Dheeraj Chahal {Dheeraj Chahal Dblpfgxidfd}; Manju Ramesh {Manju Ramesh Dblpcicxibjb}; Rekha Singhal {Rekha Singhal Dblpjexeff}
+Hypergraphs: Facilitating High-Order Modeling of the Computing Continuum | Dragi Kimovski
+@session Cloud Native, Kubernetes and Emerging Applications | Klervie Toczé {Klervie Toczé Dblpbiaxidhd}
+@keynote Continuous Developer Feedback for Cloud Native Systems | Robert Chatley
+Baking Disaster-Proof Kubernetes Applications with Efficient Recipes | Runyu Jin; Paul Muench {Paul Muench Dblpbcxgaig}; Travis Janssen; Brian Hatfield; Veera Deenadhayalan
+Towards a Workload Trace Archive for Metaverse Systems | Radu Apsan; Damla Ural; Paul Daniëlse; Vlad-Andrei Cursaru; Eames Trinh; Jesse Donkervliet; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@session Workflows and Systems | Cristina L. Abad {Cristina L. Abad Dblpiixcic}
+Peeking Behind the Serverless Implementations and Deployments of the Montage Workflow | Simon Triendl; Sashko Ristov {Sashko Ristov Dblpafxbbcgi}
+Resource Demand Profiling of Monolithic Workflows | Ivo Rohwer; Maximilian Schwinger {Maximilian Schwinger Dblpchdxecfg}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Peter Friedl; Michael Stephan; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+Empirical Evaluation of ML Models for Per-Job Power Prediction | Debajyoti Halder; Manas Acharya; Aniket Malsane; Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Erez Zadok
+A Systematic Configuration Space Exploration of the Linux Kyber I/O Scheduler | Zebin Ren {Zebin Ren Dblpdeaxefgg}; Krijn Doekemeijer; Animesh Trivedi {Animesh Trivedi Dblpigxbbaea}

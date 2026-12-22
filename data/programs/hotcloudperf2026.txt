@@ -1,0 +1,13 @@
+# HotCloudPerf 2026 (9th HotCloudPerf), held with ICPE 2026
+# source: https://hotcloudperf.spec.org/2026; the ACM record (DOI 10.1145/3777911) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Performance Across Computing Paradigms | Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}
+@keynote Osmotic Computing in Practice: Adoption Challenges and Emerging Reference Scenarios | Antonino Galletta
+@talk An Analysis of HPC and Edge Architectures in the Cloud | S. Santillan; Cristina L. Abad {Cristina L. Abad Dblpiixcic}
+@session Performance Optimization and Trade-offs | Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Performance Optimization in Stream Processing Systems: Experiment-Driven Configuration Tuning for Kafka Streams | David Chen; Sören Henning {Sören Henning Dblpcaaxibjh}; Kassiano Matteussi; Rick Rabiser {Rick Rabiser Dblprxrickrabister}
+From Monolith to Serverless: Running a Component-Based Scientific Workflow Across Execution Paradigms | Lorenz Gruber {Lorenz Gruber Dblpdjexhidi}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Marcin Copik {Marcin Copik Dblpbihxchai}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@talk Exploring Power and Latency Trade-offs in DPDK Packet Forwarding | J. Carlon; Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}; Giuseppe Lettieri {Giuseppe Lettieri Dblpchxeccc}
+@session Performance and Sustainability | Cristina L. Abad {Cristina L. Abad Dblpiixcic}
+@keynote Predictable and Energy-efficient Execution of Distributed Cloud Services: A 2-decades Research Overview | Tommaso Cucinotta {Tommaso Cucinotta Dblpjjxbcce}
+OpenDT: Exploring Datacenter Performance and Sustainability with a Self-Calibrating Digital Twin | Radu Nicolae; Jules van der Toorn; Stavriana Kraniti; Houcen Liu; Alexandru Iosup {Alexandru Iosup Dblpifxceij}

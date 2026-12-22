@@ -1,0 +1,10 @@
+# HotCloudPerf 2018 (1st HotCloudPerf), held with ICPE 2018
+# source: the ACM record (DOI 10.1145/3185768) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+Autoscaling Performance Measurement Tool | Anshul Jindal {Anshul Jindal Dblpcbhxhcij}; Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+CAUS: An Elasticity Controller for a Containerized Microservice | Floriment Klinaku {Floriment Klinaku Dblpcbhxhcdf}; Markus Frank {Markus Frank Dblpbjhxbeaj}; Steffen Becker
+Cloud-Scale Java Profiling at Alibaba | Fangxi Yin; Denghui Dong; Chuansheng Lu; Tongbao Zhang; Sanhong Li {Sanhong Li Dblpbjixhfci}; Jianmei Guo {Jianmei Guo Dblpgjxgjfd}; Kingsum Chow
+Package-Aware Scheduling of FaaS Functions | Cristina L. Abad {Cristina L. Abad Dblpiixcic}; Edwin F. Boza {Edwin F. Boza Dblpbjjxiiah}; Erwin van Eyk
+An Analysis of Workflow Formalisms for Workflows with Complex Non-Functional Requirements | Laurens Versluis {Laurens Versluis Dblpbeexhdba}; Erwin van Eyk; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+A Performance Study of Big Data Workloads in Cloud Datacenters with Network Variability | Alexandru Uta {Alexandru Uta Dblpbfexefbj}; Harry Obaseki

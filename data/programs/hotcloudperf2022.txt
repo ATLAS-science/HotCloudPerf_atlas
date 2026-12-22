@@ -1,0 +1,15 @@
+# HotCloudPerf 2022 (5th HotCloudPerf), held with ICPE 2022
+# source: https://sites.google.com/view/hotcloudperf2022; the ACM record (DOI 10.1145/3491204) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Big Data and Microservices in the Cloud | 
+@keynote Scaling Open Source Big Data Cloud Applications is Easy/Hard | Paul Brebner {Paul Brebner Dblpefxdaci}
+Beauty and the Beast: A Case Study on Performance Prototyping of Data-Intensive Containerized Cloud Applications | Floriment Klinaku {Floriment Klinaku Dblpcbhxhcdf}; Martina Rapp {Martina Rapp Dblpchhxacij}; Jörg Henss; Stephan Rhode
+MiSeRTrace: Kernel-level Request Tracing for Microservice Visibility | Thrivikraman V; Vishnu R. Dixit; Nikhil Ram S; Vikas K. Gowda; Santhosh Kumar Vasudevan; Subramaniam Kalambur
+@session Optimizing Datacenters and Development | 
+@keynote Onefold Tuning for System and DNN Model Parameters | Lydia Chen {Lydia Chen Dblpjdxcijg}
+TaskFlow: An Energy- and Makespan-Aware Task Placement Policy for Workflow Scheduling through Delay Management | Laurens Versluis {Laurens Versluis Dblpbeexhdba}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+FaaSET: A Jupyter Notebook to Streamline Every Facet of Serverless Development | Robert Cordingly; Wes Lloyd {Wes Lloyd Dblpaixbaehc}
+@session Serverless Computing | 
+@keynote Serverless Machine Learning Serving for Scalable Workflows | Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Characterizing X86 and ARM Serverless Performance Variation: A Natural Language Processing Case Study | Danielle Lambion; Robert Schmitz; Robert Cordingly; Navid Heydari; Wes Lloyd {Wes Lloyd Dblpaixbaehc}
+Measuring Baseline Overheads in Different Orchestration Mechanisms for Large FaaS Workflows | George Kousiouris; Chris Giannakos; Konstantinos Tserpes {Konstantinos Tserpes Dblphgxccjc}; Teta Stamati
