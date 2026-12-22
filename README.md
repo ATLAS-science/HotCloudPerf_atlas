@@ -1,6 +1,6 @@
 # HotCloudPerf Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/HotCloudPerf_atlas/**
+**Open the atlas: https://atlas-science.github.io/HotCloudPerf_atlas/**
 
 A map of the people of **the Workshop on Hot Topics in Cloud Computing Performance (HotCloudPerf)**: a workshop on how fast, how steady and how costly computing in the cloud is.
 
