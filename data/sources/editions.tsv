@@ -1,0 +1,11 @@
+# One row per edition of HotCloudPerf. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2018	1	icpe	April 2018	Berlin, Germany	https://research.spec.org/icpe_proceedings/2018/companion
+2	2019	2	icac	June 16-20, 2019	Umeå, Sweden	https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding
+3	2020	3	icpe	April 21, 2020	online (planned in Edmonton, Canada)	https://hotcloudperf2020.spec.org/participate
+4	2021	4	icpe	April 20, 2021	online (planned in Rennes, France)	https://sites.google.com/view/hotcloudperf2021/home
+5	2022	5	icpe	April 9, 2022	online (planned in Beijing, China)	https://sites.google.com/view/hotcloudperf2022
+6	2023	6	icpe	April 16, 2023	Coimbra, Portugal	https://hotcloudperf.spec.org/2023
+7	2024	7	icpe	May 11, 2024	London, United Kingdom	https://hotcloudperf.spec.org/2024
+8	2025	8	icpe	May 6, 2025	Toronto, Canada	https://hotcloudperf.spec.org/2025
+9	2026	9	icpe	May 5, 2026	Florence, Italy	https://hotcloudperf.spec.org/2026

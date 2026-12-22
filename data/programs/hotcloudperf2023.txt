@@ -1,0 +1,16 @@
+# HotCloudPerf 2023 (6th HotCloudPerf), held with ICPE 2023
+# source: https://hotcloudperf.spec.org/2023; the ACM record (DOI 10.1145/3578245) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+@session Understanding and Explaining the Cloud | 
+@keynote Using Cloud Native Technologies to Understand the Performance of Cloud Native Technologies | Cristian Klein {Cristian Klein Dblpcexhbbf}
+Hitchhiker's Guide for Explainability in Autoscaling | Floriment Klinaku {Floriment Klinaku Dblpcbhxhcdf}; Sandro Speth {Sandro Speth Dblpchexbhjf}; Markus Zilch; Steffen Becker
+@session Machine Learning and Microservices | 
+How Do ML Jobs Fail in Datacenters? Analysis of a Long-Term Dataset from an HPC Cluster | Xiaoyu Chu; Sacheendra Talluri {Sacheendra Talluri Dblpcbaxdebh}; Laurens Versluis {Laurens Versluis Dblpbeexhdba}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Securing the Execution of ML Workflows across the Compute Continua | Francesc-Josep Lordan Gomis; André Martin; Daniele Lezzi {Daniele Lezzi Dblpabxfacf}
+Enhancing Trace Visualizations for Microservices Performance Analysis | Jessica Leone {Jessica Leone Dblpcbcxcfae}; Luca Traini {Luca Traini Dblpccfxacje}
+Performance Experiences From Running An E-health Inference Process As FaaS Across Diverse Clusters | George Kousiouris; Aristodemos Pnevmatikakis
+@session Metaverse | 
+@keynote Scaling the Metaverse: An AI Perspective | Tania Lorido-Botran {Tania Lorido-Botran Dblpbfexghae}
+Can My WiFi Handle the Metaverse? A Performance Evaluation Of Meta's Flagship Virtual Reality Hardware | Matthijs Jansen {Matthijs Jansen Dblpcidxbeij}; Jesse Donkervliet; Animesh Trivedi {Animesh Trivedi Dblpigxbbaea}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@session Cloud Continuum | 
+@keynote Four Hot Topics in Cloud Computing Performance in Klagenfurt | Radu Prodan {Radu Prodan Dblpedxbhfe}

@@ -1,0 +1,9 @@
+# HotCloudPerf 2019 (2nd HotCloudPerf), held with ACSOS (ICAC) 2019
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+A CPU Contention Predictor for Business-Critical Workloads in Cloud Datacenters | Vincent van Beek {Vincent van Beek Dblpbgfxcaeg}; Giorgos Oikonomou {Giorgos Oikonomou Dblpbhjxcecd}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Evaluation of Two-Phase Virtual Machine Placement Algorithms for Green Cloud Datacenters | Fabio López-Pires {Fabio López-Pires Dblpbdhxgfji}; Benjamín Barán {Benjamín Barán Dblpecxggij}; Carolina Pereira {Carolina Pereira Dblpjfxhagi}; Marcelo Velázquez {Marcelo Velázquez Dblpcegxjfeh}; Osvaldo González {Osvaldo González Dblpcegxjfhe}
+Bridging the Gap between High-Performance, Cloud and Service-Oriented Computing | Alexander Ditter {Alexander Ditter Dblpfjxhdfg}; Michael Tielemann {Michael Tielemann Dblpigxgebi}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Towards Edge Benchmarking: A Methodology for Characterizing Edge Workloads | Klervie Toczé {Klervie Toczé Dblpbiaxidhd}; Norbert Schmitt {Norbert Schmitt Dblpcexddhd}; Ivona Brandic {Ivona Brandic Dblphbxcbdg}; Atakan Aral {Atakan Aral Dblpfhxhgfh}; Simin Nadjm-Tehrani {Simin Nadjm-Tehrani Dblpnxsiminnadjmtehrani}
+Transpiling Applications into Optimized Serverless Orchestrations | Joel Scheuner {Joel Scheuner Dblpbfaxgcah}; Philipp Leitner {Philipp Leitner Dblpadxfcgi}

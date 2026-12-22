@@ -1,0 +1,23 @@
+# All HotCloudPerf workshops. Each was held together with a bigger conference (host): icac = ACSOS (ICAC) (IEEE International Conference on Autonomic Computing and Self-Organizing Systems (International Conference on Autonomic Computing until 2019)), icpe = ICPE (ACM/SPEC International Conference on Performance Engineering).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2018, dates: "April 2018", place: "Berlin, Germany", web: "https://research.spec.org/icpe_proceedings/2018/companion", program: "hotcloudperf2018.txt", checked: true, host: icpe}   # 1st HotCloudPerf
+- {n: 2, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden", web: "https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding", program: "hotcloudperf2019.txt", checked: true, host: icac}   # 2nd HotCloudPerf
+- {n: 3, year: 2020, dates: "April 21, 2020", place: "online (planned in Edmonton, Canada)", web: "https://hotcloudperf2020.spec.org/participate", program: "hotcloudperf2020.txt", checked: true, host: icpe}   # 3rd HotCloudPerf
+- {n: 4, year: 2021, dates: "April 20, 2021", place: "online (planned in Rennes, France)", web: "https://sites.google.com/view/hotcloudperf2021/home", program: "hotcloudperf2021.txt", checked: true, host: icpe}   # 4th HotCloudPerf
+- {n: 5, year: 2022, dates: "April 9, 2022", place: "online (planned in Beijing, China)", web: "https://sites.google.com/view/hotcloudperf2022", program: "hotcloudperf2022.txt", checked: true, host: icpe}   # 5th HotCloudPerf
+- {n: 6, year: 2023, dates: "April 16, 2023", place: "Coimbra, Portugal", web: "https://hotcloudperf.spec.org/2023", program: "hotcloudperf2023.txt", checked: true, host: icpe}   # 6th HotCloudPerf
+- {n: 7, year: 2024, dates: "May 11, 2024", place: "London, United Kingdom", web: "https://hotcloudperf.spec.org/2024", program: "hotcloudperf2024.txt", checked: true, host: icpe}   # 7th HotCloudPerf
+- {n: 8, year: 2025, dates: "May 6, 2025", place: "Toronto, Canada", web: "https://hotcloudperf.spec.org/2025", program: "hotcloudperf2025.txt", checked: true, host: icpe}   # 8th HotCloudPerf
+- {n: 9, year: 2026, dates: "May 5, 2026", place: "Florence, Italy", web: "https://hotcloudperf.spec.org/2026", program: "hotcloudperf2026.txt", checked: true, host: icpe}   # 9th HotCloudPerf

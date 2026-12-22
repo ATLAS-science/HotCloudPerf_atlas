@@ -1,0 +1,95 @@
+# One row per programme item of HotCloudPerf. Read by tools/import_items.py. edition: the year (2010b = the second edition of 2010).
+edition	kind	title	people	source
+2018	paper	Autoscaling Performance Measurement Tool	Anshul Jindal#217/7289;Vladimir Podolskiy#205/8081;Michael Gerndt#g/MichaelGerndt	https://doi.org/10.1145/3185768.3186293
+2018	paper	CAUS: An Elasticity Controller for a Containerized Microservice	Floriment Klinaku#217/7235;Markus Frank#197/1409;Steffen Becker#	https://doi.org/10.1145/3185768.3186296
+2018	paper	Cloud-Scale Java Profiling at Alibaba	Fangxi Yin#;Denghui Dong#;Chuansheng Lu#;Tongbao Zhang#;Sanhong Li#198/7528;Jianmei Guo#69/6953;Kingsum Chow#	https://doi.org/10.1145/3185768.3186295
+2018	paper	Package-Aware Scheduling of FaaS Functions	Cristina L. Abad#88/282;Edwin F. Boza#199/8807;Erwin van Eyk#	https://doi.org/10.1145/3185768.3186294
+2018	paper	An Analysis of Workflow Formalisms for Workflows with Complex Non-Functional Requirements	Laurens Versluis#144/7310;Erwin van Eyk#;Alexandru Iosup#85/2489	https://doi.org/10.1145/3185768.3186297
+2018	paper	A Performance Study of Big Data Workloads in Cloud Datacenters with Network Variability	Alexandru Uta#154/4519;Harry Obaseki#	https://doi.org/10.1145/3185768.3186299
+2019	paper	A CPU Contention Predictor for Business-Critical Workloads in Cloud Datacenters	Vincent van Beek#165/2046;Giorgos Oikonomou#179/2423;Alexandru Iosup#85/2489	dblp:conf/saso/BeekOI19
+2019	paper	Evaluation of Two-Phase Virtual Machine Placement Algorithms for Green Cloud Datacenters	Fabio López-Pires#137/6598;Benjamín Barán#42/6689;Carolina Pereira#95/7068;Marcelo Velázquez#246/9547;Osvaldo González#246/9574	dblp:conf/saso/Lopez-PiresBPVG19
+2019	paper	Bridging the Gap between High-Performance, Cloud and Service-Oriented Computing	Alexander Ditter#59/7356;Michael Tielemann#86/6418;Dietmar Fey#09/4727	dblp:conf/saso/DitterTF19
+2019	paper	Towards Edge Benchmarking: A Methodology for Characterizing Edge Workloads	Klervie Toczé#180/8373;Norbert Schmitt#24/3373;Ivona Brandic#71/2136;Atakan Aral#57/7657;Simin Nadjm-Tehrani#n/SiminNadjmTehrani	dblp:conf/saso/ToczeSBAN19
+2019	paper	Transpiling Applications into Optimized Serverless Orchestrations	Joel Scheuner#150/6207;Philipp Leitner#03/5268	dblp:conf/saso/ScheunerL19
+2020	keynote	Gathering Reliable Performance Measurements in the Cloud	Robert Ricci#37/2827	https://hotcloudperf2020.spec.org/participate
+2020	keynote	Conducting Credible Performance Evaluations in Environments with Highly Variable Performance	Tim Brecht#	https://hotcloudperf2020.spec.org/participate
+2020	paper	Towards Performance Modeling of Speculative Execution for Cloud Applications	Tommi Nylander#224/8037;Johan Ruuskanen#237/7750;Karl-Erik Årzén#61/6056;Martina Maggio#02/8575	https://doi.org/10.1145/3375555.3384379
+2020	paper	Migrating from Monolithic to Serverless: A FinTech Case Study	Alireza Goli#;Omid Hajihassani#;Hamzeh Khazaei#94/9942;Omid Ardakanian#;Moe Rashidi#;Tyler Dauphinee#	https://doi.org/10.1145/3375555.3384380
+2020	paper	Beyond Microbenchmarks: The SPEC-RG Vision for a Comprehensive Serverless Benchmark	Erwin van Eyk#;Joel Scheuner#150/6207;Simon Eismann#178/4172;Cristina L. Abad#88/282;Alexandru Iosup#85/2489	https://doi.org/10.1145/3375555.3384381
+2021	keynote	Container Orchestration in Geo-Distributed Fog Computing Platforms	Guillaume Pierre#63/6649	https://sites.google.com/view/hotcloudperf2021/home
+2021	keynote	AWS Lambda's Performance Journey	Marc Brooker#	https://sites.google.com/view/hotcloudperf2021/home
+2021	session	Applications and Machine Learning		https://sites.google.com/view/hotcloudperf2021/home
+2021	paper	An Empirical Evaluation of the Performance of Video Conferencing Systems	Richard Bieringa#;Abijith Radhakrishnan#;Tavneet Singh#;Sophie Vos#;Jesse Donkervliet#;Alexandru Iosup#85/2489	https://doi.org/10.1145/3447545.3451186
+2021	paper	Performance and Cost Comparison of Cloud Services for Deep Learning Workload	Dheeraj Chahal#56/8353;Mayank Mishra#20/2839;Surya Palepu#290/3984;Rekha Singhal#94/455	https://doi.org/10.1145/3447545.3451184
+2021	paper	Distributed Double Machine Learning with a Serverless Architecture	Malte S. Kurz#	https://doi.org/10.1145/3447545.3451181
+2021	paper	GradeML: Towards Holistic Performance Analysis for Machine Learning Workflows	Tim Hegeman#;Matthijs Jansen#283/1489;Alexandru Iosup#85/2489;Animesh Trivedi#86/11040	https://doi.org/10.1145/3447545.3451185
+2021	session	Performance in the Cloud		https://sites.google.com/view/hotcloudperf2021/home
+2021	paper	Towards Independent Run-Time Cloud Monitoring	Luuk Klaver#;Thijs van der Knaap#;Johan van der Geest#;Edwin Harmsma#;Bram van der Waaij#;Paolo Pileggi#	https://doi.org/10.1145/3447545.3451180
+2021	paper	10 Years Later: Cloud Computing is Closing the Performance Gap	Giulia Guidi#183/8439;Marquita Ellis#204/5576;Aydin Buluç#80/1552;Katherine Yelick#y/KAYelick;David Culler#c/DavidECuller	https://doi.org/10.1145/3447545.3451183
+2021	paper	Cloud Performance Variability Prediction	Yuxuan Zhao#;Dmitry Duplyakin#151/5510;Robert Ricci#37/2827;Alexandru Uta#154/4519	https://doi.org/10.1145/3447545.3451182
+2022	session	Big Data and Microservices in the Cloud		https://sites.google.com/view/hotcloudperf2022
+2022	keynote	Scaling Open Source Big Data Cloud Applications is Easy/Hard	Paul Brebner#45/3028	https://sites.google.com/view/hotcloudperf2022
+2022	paper	Beauty and the Beast: A Case Study on Performance Prototyping of Data-Intensive Containerized Cloud Applications	Floriment Klinaku#217/7235;Martina Rapp#277/0289;Jörg Henss#;Stephan Rhode#	https://doi.org/10.1145/3491204.3527482
+2022	paper	MiSeRTrace: Kernel-level Request Tracing for Microservice Visibility	Thrivikraman V#;Vishnu R. Dixit#;Nikhil Ram S#;Vikas K. Gowda#;Santhosh Kumar Vasudevan#;Subramaniam Kalambur#	https://doi.org/10.1145/3491204.3527462
+2022	session	Optimizing Datacenters and Development		https://sites.google.com/view/hotcloudperf2022
+2022	keynote	Onefold Tuning for System and DNN Model Parameters	Lydia Chen#93/2896	https://sites.google.com/view/hotcloudperf2022
+2022	paper	TaskFlow: An Energy- and Makespan-Aware Task Placement Policy for Workflow Scheduling through Delay Management	Laurens Versluis#144/7310;Alexandru Iosup#85/2489	https://doi.org/10.1145/3491204.3527466
+2022	paper	FaaSET: A Jupyter Notebook to Streamline Every Facet of Serverless Development	Robert Cordingly#;Wes Lloyd#08/10472	https://doi.org/10.1145/3491204.3527464
+2022	session	Serverless Computing		https://sites.google.com/view/hotcloudperf2022
+2022	keynote	Serverless Machine Learning Serving for Scalable Workflows	Evgenia Smirni#s/EvgeniaSmirni	https://sites.google.com/view/hotcloudperf2022
+2022	paper	Characterizing X86 and ARM Serverless Performance Variation: A Natural Language Processing Case Study	Danielle Lambion#;Robert Schmitz#;Robert Cordingly#;Navid Heydari#;Wes Lloyd#08/10472	https://doi.org/10.1145/3491204.3543506
+2022	paper	Measuring Baseline Overheads in Different Orchestration Mechanisms for Large FaaS Workflows	George Kousiouris#;Chris Giannakos#;Konstantinos Tserpes#76/2292;Teta Stamati#	https://doi.org/10.1145/3491204.3527467
+2023	session	Understanding and Explaining the Cloud		https://hotcloudperf.spec.org/2023
+2023	keynote	Using Cloud Native Technologies to Understand the Performance of Cloud Native Technologies	Cristian Klein#24/7115	https://hotcloudperf.spec.org/2023
+2023	paper	Hitchhiker's Guide for Explainability in Autoscaling	Floriment Klinaku#217/7235;Sandro Speth#274/1795;Markus Zilch#;Steffen Becker#	https://doi.org/10.1145/3578245.3584728
+2023	session	Machine Learning and Microservices		https://hotcloudperf.spec.org/2023
+2023	paper	How Do ML Jobs Fail in Datacenters? Analysis of a Long-Term Dataset from an HPC Cluster	Xiaoyu Chu#;Sacheendra Talluri#210/3417;Laurens Versluis#144/7310;Alexandru Iosup#85/2489	https://doi.org/10.1145/3578245.3584726
+2023	paper	Securing the Execution of ML Workflows across the Compute Continua	Francesc-Josep Lordan Gomis#;André Martin#;Daniele Lezzi#01/5025	https://doi.org/10.1145/3578245.3584727
+2023	paper	Enhancing Trace Visualizations for Microservices Performance Analysis	Jessica Leone#212/2504;Luca Traini#225/0294	https://doi.org/10.1145/3578245.3584729
+2023	paper	Performance Experiences From Running An E-health Inference Process As FaaS Across Diverse Clusters	George Kousiouris#;Aristodemos Pnevmatikakis#	https://doi.org/10.1145/3578245.3585023
+2023	session	Metaverse		https://hotcloudperf.spec.org/2023
+2023	keynote	Scaling the Metaverse: An AI Perspective	Tania Lorido-Botran#154/6704	https://hotcloudperf.spec.org/2023
+2023	paper	Can My WiFi Handle the Metaverse? A Performance Evaluation Of Meta's Flagship Virtual Reality Hardware	Matthijs Jansen#283/1489;Jesse Donkervliet#;Animesh Trivedi#86/11040;Alexandru Iosup#85/2489	https://doi.org/10.1145/3578245.3585022
+2023	session	Cloud Continuum		https://hotcloudperf.spec.org/2023
+2023	keynote	Four Hot Topics in Cloud Computing Performance in Klagenfurt	Radu Prodan#43/1754	https://hotcloudperf.spec.org/2023
+2024	session	Performance, Scaling and Energy Efficiency	Dragi Kimovski#	https://hotcloudperf.spec.org/2024
+2024	keynote	Upscaling Messaging and Stateful Computation	Josef Spillner#	https://hotcloudperf.spec.org/2024
+2024	paper	FootPrinter: Quantifying Data Center Carbon Footprint	Dante Niewenhuis#;Sacheendra Talluri#210/3417;Alexandru Iosup#85/2489;Tiziano De Matteis#144/4354	https://doi.org/10.1145/3629527.3651419
+2024	invited	Into the Fire: Delving into Kubernetes Performance and Scale with Kube-burner	Sai Sindhur Malleni#;Raul Sevilla Canavate#;Vishnu Challa#	https://hotcloudperf.spec.org/2024
+2024	session	Serverless, Multi-Cloud and Computing Continuum	Nikolas Herbst#130/4084	https://hotcloudperf.spec.org/2024
+2024	keynote	Engineering Serverless Application Life-cycles in Federated Serverless Infrastructures	Sashko Ristov#05/11268	https://hotcloudperf.spec.org/2024
+2024	paper	Towards Geo-Distributed Training of ML Models in a Multi-Cloud Environment	Chetan Phalak#160/3787;Dheeraj Chahal#56/8353;Manju Ramesh#282/8191;Rekha Singhal#94/455	https://doi.org/10.1145/3629527.3651422
+2024	paper	Hypergraphs: Facilitating High-Order Modeling of the Computing Continuum	Dragi Kimovski#	https://doi.org/10.1145/3629527.3651423
+2024	session	Cloud Native, Kubernetes and Emerging Applications	Klervie Toczé#180/8373	https://hotcloudperf.spec.org/2024
+2024	keynote	Continuous Developer Feedback for Cloud Native Systems	Robert Chatley#	https://hotcloudperf.spec.org/2024
+2024	paper	Baking Disaster-Proof Kubernetes Applications with Efficient Recipes	Runyu Jin#;Paul Muench#12/6086;Travis Janssen#;Brian Hatfield#;Veera Deenadhayalan#	https://doi.org/10.1145/3629527.3651417
+2024	paper	Towards a Workload Trace Archive for Metaverse Systems	Radu Apsan#;Damla Ural#;Paul Daniëlse#;Vlad-Andrei Cursaru#;Eames Trinh#;Jesse Donkervliet#;Alexandru Iosup#85/2489	https://doi.org/10.1145/3629527.3651421
+2024	session	Workflows and Systems	Cristina L. Abad#88/282	https://hotcloudperf.spec.org/2024
+2024	paper	Peeking Behind the Serverless Implementations and Deployments of the Montage Workflow	Simon Triendl#;Sashko Ristov#05/11268	https://doi.org/10.1145/3629527.3651420
+2024	paper	Resource Demand Profiling of Monolithic Workflows	Ivo Rohwer#;Maximilian Schwinger#273/4256;Nikolas Herbst#130/4084;Peter Friedl#;Michael Stephan#;Samuel Kounev#k/SamuelKounev	https://doi.org/10.1145/3629527.3651425
+2024	paper	Empirical Evaluation of ML Models for Per-Job Power Prediction	Debajyoti Halder#;Manas Acharya#;Aniket Malsane#;Anshul Gandhi#62/2403;Erez Zadok#	https://doi.org/10.1145/3629527.3651418
+2024	paper	A Systematic Configuration Space Exploration of the Linux Kyber I/O Scheduler	Zebin Ren#340/4566;Krijn Doekemeijer#;Animesh Trivedi#86/11040	https://doi.org/10.1145/3629527.3651416
+2025	session	AI Performance	Klervie Toczé#180/8373	https://hotcloudperf.spec.org/2025
+2025	keynote	The Cloud AI Imperative: Performance, Regulation, and Intelligent Automation	Padma Apparao#19/3081	https://hotcloudperf.spec.org/2025
+2025	session	Resource Management and Performance Evaluation	Tommaso Cucinotta#99/1224	https://hotcloudperf.spec.org/2025
+2025	paper	Investigating Performance Overhead of Distributed Tracing in Microservices and Serverless Systems	Anders Nõu#;Sacheendra Talluri#210/3417;Alexandru Iosup#85/2489;Daniele Bonetta#51/8686	https://doi.org/10.1145/3680256.3721316
+2025	paper	IrisBench: An Open-Source Benchmark Suite for Video Processing Systems in Cloud	Zhiqi Li#;Ruiqi Yu#;Jianshu Liu#	https://doi.org/10.1145/3680256.3721317
+2025	paper	Introducing Resource Awareness Levels in Edge Computing Resource Management	Klervie Toczé#180/8373	https://doi.org/10.1145/3680256.3721329
+2025	paper	GenAI for bottleneck Detection in Cloud Architecture	Sharod Roy Choudhury#;Dheeraj Chahal#56/8353;Chetan Phalak#160/3787;Manju Ramesh#282/8191;Rekha Singhal#94/455	https://doi.org/10.1145/3680256.3721333
+2025	session	Memory and Service Performance	Cristina L. Abad#88/282	https://hotcloudperf.spec.org/2025
+2025	paper	Remote Memory Prefetching: Is Coarse-grained Fine?	James McMahon#;Vinita Pawar#;Ryan Stutsman#02/1650	https://doi.org/10.1145/3680256.3721318
+2025	paper	ObjecTier: Non-Invasively Boosting Memory Tiering Performance	Vinita Pawar#;Ankit Bhardwaj#;Ryan Stutsman#02/1650	https://doi.org/10.1145/3680256.3721319
+2025	paper	FAILS: A Framework for Automated Collection and Analysis of LLM Service Incidents	Sándor Battaglini-Fischer#;Nishanthi Srinivasan#;Bálint László Szarvas#;Xiaoyu Chu#;Alexandru Iosup#85/2489	https://doi.org/10.1145/3680256.3721320
+2025	session	Applications and Performance Modeling	Klervie Toczé#180/8373	https://hotcloudperf.spec.org/2025
+2025	paper	Microservice Applications and Their Workloads on GitHub	Yannik Lubas#;Martin Straesser#;Ivo Rohwer#;Samuel Kounev#k/SamuelKounev;André Bauer#17/3178	https://doi.org/10.1145/3680256.3721321
+2025	panel	Performance Modeling for the Computing Continuum	Klervie Toczé [moderator]#180/8373;Padma Apparao#19/3081;Tommaso Cucinotta#99/1224;Matthijs Jansen#283/1489;Jose Castillo Lema#	https://hotcloudperf.spec.org/2025
+2026	session	Performance Across Computing Paradigms	Nikolas Herbst#130/4084	https://hotcloudperf.spec.org/2026
+2026	keynote	Osmotic Computing in Practice: Adoption Challenges and Emerging Reference Scenarios	Antonino Galletta#	https://hotcloudperf.spec.org/2026
+2026	talk	An Analysis of HPC and Edge Architectures in the Cloud	S. Santillan#;Cristina L. Abad#88/282	https://hotcloudperf.spec.org/2026
+2026	session	Performance Optimization and Trade-offs	Alexandru Iosup#85/2489	https://hotcloudperf.spec.org/2026
+2026	paper	Performance Optimization in Stream Processing Systems: Experiment-Driven Configuration Tuning for Kafka Streams	David Chen#;Sören Henning#200/8197;Kassiano Matteussi#;Rick Rabiser#r/RickRabister	https://doi.org/10.1145/3777911.3800636
+2026	paper	From Monolith to Serverless: Running a Component-Based Scientific Workflow Across Execution Paradigms	Lorenz Gruber#394/7838;Nikolas Herbst#130/4084;Marcin Copik#187/2708;Samuel Kounev#k/SamuelKounev	https://doi.org/10.1145/3777911.3800635
+2026	talk	Exploring Power and Latency Trade-offs in DPDK Packet Forwarding	J. Carlon#;Tommaso Cucinotta#99/1224;Giuseppe Lettieri#27/4222	https://hotcloudperf.spec.org/2026
+2026	session	Performance and Sustainability	Cristina L. Abad#88/282	https://hotcloudperf.spec.org/2026
+2026	keynote	Predictable and Energy-efficient Execution of Distributed Cloud Services: A 2-decades Research Overview	Tommaso Cucinotta#99/1224	https://hotcloudperf.spec.org/2026
+2026	paper	OpenDT: Exploring Datacenter Performance and Sustainability with a Self-Calibrating Digital Twin	Radu Nicolae#;Jules van der Toorn#;Stavriana Kraniti#;Houcen Liu#;Alexandru Iosup#85/2489	https://doi.org/10.1145/3777911.3800634

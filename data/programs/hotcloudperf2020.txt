@@ -1,0 +1,9 @@
+# HotCloudPerf 2020 (3rd HotCloudPerf), held with ICPE 2020
+# source: https://hotcloudperf2020.spec.org/participate; the ACM record (DOI 10.1145/3375555) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-22.
+# GAP: no sessions or session chairs yet.
+@keynote Gathering Reliable Performance Measurements in the Cloud | Robert Ricci {Robert Ricci Dblpdhxcich}
+@keynote Conducting Credible Performance Evaluations in Environments with Highly Variable Performance | Tim Brecht
+Towards Performance Modeling of Speculative Execution for Cloud Applications | Tommi Nylander {Tommi Nylander Dblpccexiadh}; Johan Ruuskanen {Johan Ruuskanen Dblpcdhxhhfa}; Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Martina Maggio {Martina Maggio Dblpacxifhf}
+Migrating from Monolithic to Serverless: A FinTech Case Study | Alireza Goli; Omid Hajihassani; Hamzeh Khazaei {Hamzeh Khazaei Dblpjexjjec}; Omid Ardakanian; Moe Rashidi; Tyler Dauphinee
+Beyond Microbenchmarks: The SPEC-RG Vision for a Comprehensive Serverless Benchmark | Erwin van Eyk; Joel Scheuner {Joel Scheuner Dblpbfaxgcah}; Simon Eismann {Simon Eismann Dblpbhixebhc}; Cristina L. Abad {Cristina L. Abad Dblpiixcic}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
